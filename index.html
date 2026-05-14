@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>8 Ball Pool - Compacto</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="game-shell">
+    <header class="hud">
+      <div class="score">Bolas restantes: <strong id="remaining">15</strong></div>
+      <button id="newGameBtn" type="button">Nova partida</button>
+    </header>
+
+    <section class="table-wrap" aria-label="Mesa de sinuca">
+      <canvas id="gameCanvas" width="960" height="540"></canvas>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
